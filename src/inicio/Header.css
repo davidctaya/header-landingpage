@@ -1,0 +1,47 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    font-family: 'Montserrat';
+}
+.header-full-width{
+    width: 100%;
+    background-color: white;
+}
+.header-conte{
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    
+    max-width: 1200px;
+    margin: 0 auto;
+    padding:  20px;
+    align-items: center;
+}
+.lista-con{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    color: black;
+    list-style: none;
+    align-items: center;
+    font-size: 20px;
+    
+}
+.header-conte a{
+    text-decoration: none;
+    color: black;
+}
+.logo{
+  font-size: 30px;
+}
+.btn-presupuesto{
+    background-color: #c2000d;
+    border: none;
+    height: 50px;
+    border-radius: 10px;
+    color: white;
+    font-weight: 700;
+    
+}
