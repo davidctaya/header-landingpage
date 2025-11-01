@@ -2,7 +2,7 @@ import './Header.css';
 
 function Headere() {
     return (
-        <header className='header-full-width'>
+        <header  className='header-full-width'>
             <div className="header-conte" >
                 <a href="#" className="logo">Fire Safety Co.</a>
                 <nav className="alternativas-conteiner">

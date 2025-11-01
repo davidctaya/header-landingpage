@@ -1,0 +1,100 @@
+/* --- Estilos Generales del Footer --- */
+
+.site-footer {
+  /* Este es el color de fondo oscuro de la imagen */
+  background-color: #212936; 
+  
+  /* Este es el color de texto principal (el gris claro) */
+  color: #adb5bd; 
+  
+  padding: 50px 0; /* Espacio arriba y abajo */
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+/* --- Contenedor Principal --- */
+.container {
+  width: 90%;
+  max-width: 1140px; /* Ancho estándar para contenedores */
+  margin: 0 auto; /* Centra el contenido */
+
+}
+
+/* --- Rejilla de 3 Columnas --- */
+.footer-grid {
+  display: grid;
+  
+  /* Crea 3 columnas de tamaño idéntico */
+  grid-template-columns: repeat(3, 1fr); 
+  
+  gap: 30px; /* Espacio entre las columnas */
+  margin-bottom: 30px; /* Espacio antes de la línea de copyright */
+}
+
+/* --- Títulos de Columna (h4) --- */
+.site-footer h4 {
+  color: #ffffff; /* Títulos en blanco brillante */
+  font-size: 1.1rem; /* ~17-18px */
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+/* --- Texto Pequeño (p.small) --- */
+.site-footer p.small {
+  font-size: 0.9rem; /* ~14px */
+  margin: 0;
+  color: #adb5bd; /* Asegura que el color sea el gris claro */
+}
+
+/* --- Enlaces del Footer --- */
+.site-footer a {
+  color: inherit; /* Hereda el color gris claro de 'p.small' */
+  text-decoration: none; /* Quita el subrayado */
+  transition: color 0.2s ease;
+}
+
+.site-footer a:hover {
+  color: #ffffff; /* Se pone blanco al pasar el mouse */
+  text-decoration: underline;
+}
+
+/* --- Iconos de Redes (para la 3ra columna) --- */
+.footer-grid > div:last-child p.small {
+  /* Si usas <a> para los iconos */
+  display: flex;
+  gap: 15px; /* Espacio entre iconos */
+}
+
+.footer-grid > div:last-child a {
+  font-size: 1.2rem; /* Hace los iconos (o texto) un poco más grandes */
+}
+
+
+/* --- Copyright (reemplaza tu estilo en línea) --- */
+.footer-copyright {
+  margin-top: 30px;
+  
+  /* Borde superior gris muy sutil */
+  border-top: 1px solid rgba(255, 255, 255, 0.1); 
+  
+  padding-top: 25px;
+  color: #9aa2ab; /* Color gris más oscuro para el copyright */
+  font-size: 13px;
+  text-align: center; /* Centra el texto como en la imagen */
+}
+
+
+/* --- Diseño Responsivo (Móvil) --- */
+@media (max-width: 768px) {
+  .footer-grid {
+    /* Apila las columnas una encima de otra */
+    grid-template-columns: 1fr; 
+    text-align: center; /* Centra el texto cuando está apilado */
+  }
+  
+  .footer-grid > div:last-child p.small {
+    /* Centra los iconos de redes en móvil */
+    justify-content: center;
+  }
+}

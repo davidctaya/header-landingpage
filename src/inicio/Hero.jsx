@@ -3,7 +3,7 @@ import './Hero.css';
 function Hero() {
 
     return (
-        <div className="conteiner-body ">
+        <div id="inicio" className="conteiner-body ">
             <div className="container-Hero">
                 <div className="container-titulomain">
                     <h1>Protección Contra Incendios <br />

@@ -1,0 +1,90 @@
+/* Contenedor principal que envuelve todas las tarjetas */
+.servicios-container {
+  display: flex;
+  justify-content: center; /* Centra las tarjetas si no ocupan todo el ancho */
+  flex-wrap: wrap; /* Permite que las tarjetas pasen a la línea de abajo en pantallas pequeñas */
+  gap: 20px; /* Este es el espacio entre cada tarjeta */
+  padding: 20px; /* Un poco de espacio alrededor del contenedor */
+  max-width: 100%; /* Limita el ancho máximo del contenedor */
+  margin: 0 auto; /* Centra el contenedor en la página */
+}
+
+/* Estilo individual para cada tarjeta de servicio */
+.servicio-card {
+  background-color: #ffffff;
+  border: 1px solid #e9e9e9; /* Borde gris muy claro, casi invisible */
+  border-radius: 10px; /* Esquinas redondeadas */
+  padding: 24px;
+  text-align: center;
+  
+  /* Sombra suave para un efecto "flotante" */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  
+  /* Flexbox: Define cómo crecen y se encogen las tarjetas */
+  flex-basis: 280px; /* Ancho base de cada tarjeta */
+  flex-grow: 1; /* Permite que las tarjetas crezcan para llenar el espacio */
+  max-width: 250px; /* Ancho máximo para que no se estiren demasiado */
+  height: 220px;
+  
+  /* Transición suave para el efecto hover */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efecto sutil al pasar el mouse por encima */
+.servicio-card:hover {
+  transform: translateY(-5px); /* Eleva la tarjeta ligeramente */
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08); /* Sombra un poco más pronunciada */
+}
+
+/* Estilo para el título (h2) de la tarjeta */
+.servicio-card h2 {
+  /* Puedes ajustar la fuente a la de tu proyecto */
+  font-family: Arial, Helvetica, sans-serif; 
+  font-size: 1.15rem; /* ~18px */
+  font-weight: 700; /* Negrita */
+  color: #333; /* Color de texto oscuro */
+  margin-top: 0;
+  margin-bottom: 12px; /* Espacio entre el título y la descripción */
+}
+
+/* Estilo para el párrafo (p) de descripción */
+.servicio-card p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9rem; /* ~14px */
+  color: #666; /* Color de texto gris */
+  line-height: 1.5; /* Espacio entre líneas para mejor legibilidad */
+  margin: 0; /* Quitamos el margen por defecto del párrafo */
+}
+
+/* Estilo para el icono circular (la etiqueta img) */
+.servicio-card img {
+  width: 60px;   /* Ancho del círculo */
+  height: 60px;  /* Alto del círculo */
+  padding: 12px; /* Espacio interno para que el icono no toque el borde */
+  box-sizing: border-box; /* Asegura que el padding no aumente el tamaño total */
+  
+  background-color: #fdeeee; /* Fondo rojo pálido */
+  border-radius: 50%; /* Esto lo hace perfectamente circular */
+  
+  margin-bottom: 15px; /* Espacio entre el icono y el título */
+  
+  /* Opcional: si tus iconos no son rojos, esto puede teñirlos */
+  /* filter: invert(35%) sepia(89%) saturate(1466%) hue-rotate(335deg) brightness(99%) contrast(80%); */
+}
+
+/* Ajuste al H2 si se usa el icono */
+.servicio-card h2 {
+  margin-top: 15px; /* Añade espacio sobre el título si la imagen NO está */
+}
+
+.servicio-card img + h2 {
+  margin-top: 0; /* Quita el espacio si la imagen SÍ está */
+}
+
+.proteccion-section h1 {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 2.2rem;
+  color: #464646;
+  margin-bottom: 30px;
+}

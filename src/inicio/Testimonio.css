@@ -1,0 +1,107 @@
+/* --- Sección Completa --- */
+
+.testimonial-section {
+  width: 70%;
+  padding: 50px 20px; /* Espacio arriba/abajo y a los lados */
+  background-color: #fdfdfd; /* Fondo de sección muy claro */
+  text-align: center;
+  font-family: Arial, sans-serif;
+  margin: 0 auto; /* Centra la sección en la página */
+  margin-top: 70px;
+  margin-bottom: 70px;
+  height: auto ;
+  padding: 40px;
+}
+
+.testimonial-section h1 {
+  font-size: 2rem; /* ~32px */
+  color: #333;
+  margin-bottom: 40px; /* Espacio entre el título y las tarjetas */
+}
+
+/* --- Contenedor de las tarjetas --- */
+
+.contenedor-testimonios {
+  display: flex; /* Pone las tarjetas en fila */
+  justify-content: center; /* Centra las tarjetas */
+  flex-wrap: wrap; /* Permite que las tarjetas se muevan a la siguiente línea si es necesario */
+  gap: 25px; /* El espacio entre cada tarjeta */
+  max-width: 1200px; /* Limita el ancho total */
+  margin: 0 auto; /* Centra el contenedor en la sección */
+}
+
+/* --- Tarjeta de Testimonio Individual --- */
+
+.testimonio-card {
+  background-color: #f9f9f9; /* Fondo gris claro de la tarjeta */
+  border: 1px solid #f0f0f0; /* Borde sutil */
+  border-radius: 10px;
+  padding: 24px;
+  text-align: left; /* Alineamos el texto de la tarjeta a la izquierda */
+
+  /* Flexbox: Define cómo crecen y se encogen */
+  flex-basis: 300px; /* Ancho base */
+  flex-grow: 1; /* Permite crecer */
+  max-width: 380px; /* Límite de ancho */
+  height: 200px;
+
+  /* Sombra muy sutil para dar profundidad */
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.04);
+}
+
+/* El texto de la cita (bloquequote) */
+.testimonio-card span {
+  font-size: 0.95rem; /* ~15px */
+  font-style: italic;
+  color: #333;
+  line-height: 1.6; /* Espacio entre líneas */
+  margin: 0;
+  margin-bottom: 20px; /* Espacio entre la cita y el autor */
+  position: relative;
+}
+
+/* --- Información del Autor --- */
+
+.autor-info {
+  /* Si en el futuro añades la imagen, este 'flex' 
+    la pondrá al lado del texto automáticamente.
+  */
+ 
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  gap: 12px;
+}
+
+.autor-texto .nombre {
+  padding-top: 10px;
+  font-size: 1rem; /* ~14.5px */
+  font-weight: 700; /* Negrita */
+  color: #222;
+  margin: 0;
+}
+
+.autor-texto .cargo {
+  font-size: 0.85rem; /* ~13.5px */
+  color: #666;
+  margin: 0;
+}
+.testimonial-section h1 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 2.2rem;
+  color: #464646;
+
+}
+
+/* --- Diseño Responsivo --- */
+@media (max-width: 768px) {
+  .contenedor-testimonios {
+    flex-direction: column; /* Apila las tarjetas verticalmente */
+    align-items: center; /* Centra las tarjetas en la pila */
+  }
+  
+  .testimonio-card {
+    width: 90%;
+    max-width: 450px; /* Un ancho máximo para tabletas */
+  }
+}
